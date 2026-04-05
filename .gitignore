@@ -1,21 +1,18 @@
-# Visual Studio
+
+
 .vs/
 bin/
 obj/
 Debug/
-Release/
-*.user
-*.suo
-*.sln.docstates
 
-# Build results
-[Dd]ebug/
-[Rr]elease/
-x64/
-x86/
+
+
+
 build/
 
-# IntelliSense
+
 *.ipch
 *.iobj
 *.ipdb
+
+
